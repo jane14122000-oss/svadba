@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кирилл &amp; Евгения — Приглашение на свадьбу</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20100%20100'%3E%3Ctext%20y='.9em'%20font-size='90'%3E%F0%9F%A4%8D%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Обложка -->
+    <header class="cover">
+        <div class="cover__photo" style="background-image:url('assets/images/couple-1.jpg')"></div>
+        <div class="cover__scrim"></div>
+        <div class="cover__inner">
+            <p class="script cover__pre">Приглашение на свадьбу</p>
+            <h1 class="cover__names" data-letters>Кирилл<span class="amp">&amp;</span>Евгения</h1>
+            <div class="cover__rule"></div>
+            <p class="cover__date">22 августа 2026</p>
+        </div>
+        <div class="cover__hint" aria-hidden="true"><span></span></div>
+    </header>
+
+    <!-- Таймер -->
+    <section class="section countdown">
+        <p class="eyebrow">До торжества осталось</p>
+        <div class="timer" id="timer">
+            <div class="timer__block"><span class="timer__num" id="days">00</span><span class="timer__lbl">дней</span></div>
+            <div class="timer__block"><span class="timer__num" id="hours">00</span><span class="timer__lbl">часов</span></div>
+            <div class="timer__block"><span class="timer__num" id="minutes">00</span><span class="timer__lbl">минут</span></div>
+            <div class="timer__block"><span class="timer__num" id="seconds">00</span><span class="timer__lbl">секунд</span></div>
+        </div>
+    </section>
+
+    <!-- Приглашение -->
+    <section class="section invite reveal">
+        <h2 class="title" id="greeting">Дорогой гость!</h2>
+        <p class="lead">
+            Мы рады сообщить Вам, что состоится самое главное торжество в нашей жизни — день нашей свадьбы!
+            Приглашаем Вас разделить с нами радость этого незабываемого дня.
+        </p>
+    </section>
+
+    <!-- Фото -->
+    <section class="photo-band reveal">
+        <div class="photo-band__item"><img src="assets/images/couple-2.jpg" alt=""></div>
+        <div class="photo-band__item"><img src="assets/images/couple-3.jpg" alt=""></div>
+    </section>
+
+    <!-- Детали -->
+    <section class="section details reveal">
+        <p class="script details__when">Ждём вас</p>
+        <div class="details__grid">
+            <div class="details__cell">
+                <span class="details__label">Дата и время</span>
+                <span class="details__value">22.08.2026 · 16:00</span>
+            </div>
+            <div class="details__cell">
+                <span class="details__label">Место</span>
+                <span class="details__value">Ресторан BRERA</span>
+            </div>
+            <div class="details__cell">
+                <span class="details__label">Адрес</span>
+                <span class="details__value">Нижний Новгород,<br>ул. Пискунова 18А</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Дресс-код -->
+    <section class="section dresscode reveal">
+        <h2 class="title">Дресс-код</h2>
+        <p class="lead">
+            Будем искренне признательны, если в своих нарядах вы отдадите предпочтение светлым, воздушным
+            тканям в предложенной гамме (шелк, шифон, лен или легкий хлопок). Пусть вам будет комфортно и легко!
+        </p>
+        <div class="palette">
+            <span class="palette__dot" style="background:#efe6cb"></span>
+            <span class="palette__dot" style="background:#f0ddd3"></span>
+            <span class="palette__dot" style="background:#dfc2ae"></span>
+            <span class="palette__dot" style="background:#cfd7d9"></span>
+            <span class="palette__dot" style="background:#c4bdb1"></span>
+        </div>
+        <p class="note">Можно выбрать любой из этих оттенков.</p>
+    </section>
+
+    <!-- Расписание -->
+    <section class="section timetable reveal">
+        <h2 class="title">Расписание дня</h2>
+        <ul class="timetable__list">
+            <li class="timetable__item"><span class="timetable__time">16:00</span><span class="timetable__desc">Сбор гостей</span></li>
+            <li class="timetable__item"><span class="timetable__time">16:30</span><span class="timetable__desc">Церемония</span></li>
+            <li class="timetable__item"><span class="timetable__time">17:30</span><span class="timetable__desc">Банкет</span></li>
+        </ul>
+    </section>
+
+    <!-- Финал -->
+    <footer class="final">
+        <p class="script final__text">Будем рады видеть вас<br>на нашем празднике!</p>
+        <h2 class="final__names">Кирилл <span class="amp">&amp;</span> Евгения</h2>
+    </footer>
+
+    <script>window.WEDDING_DATE = "Aug 22, 2026 16:00:00";</script>
+    <script src="js/script.js"></script>
+</body>
+</html>
